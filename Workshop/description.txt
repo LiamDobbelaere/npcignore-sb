@@ -1,0 +1,26 @@
+[b]Toolgun → NPC Ignore → left-click a player.[/b] NPCs stop targeting them. Everyone else still gets shot.
+
+For staff who need to film or supervise a fight without being attacked.
+
+[h2]Ignore someone[/h2]
+[olist]
+[*]Pick [b]NPC Ignore[/b] from the toolgun.
+[*]Left-click a player to toggle them. Right-click toggles you.
+[*]Check the notice in the top-right corner. It confirms every change.
+[/olist]
+
+[h2]Take someone off the list[/h2]
+[olist]
+[*]Open the spawn menu and select the [b]NPC Ignore[/b] tool.
+[*]Pick a player with [b]Previous[/b] / [b]Next[/b]. Offline players are listed too.
+[*]Click [b]Remove selected[/b].
+[/olist]
+
+[h2]Good to know[/h2]
+[list]
+[*]Admins only. The host always has access.
+[*]Saved by SteamID: survives respawns, reconnects and server restarts.
+[*]An NPC that was chasing you stops shooting right away. It may check where it last saw you for a few seconds.
+[*]NPCs with their own custom targeting code may not respect it.
+[*]To make NPCs ignore every player at once, use [b]npc_notarget 1[/b].
+[/list]
